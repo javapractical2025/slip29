@@ -1,0 +1,60 @@
+Slip 29- Write a program to create a class
+Customer(custno,custname,contactnumber,custaddr).
+Write a method to search the customer name with given contact number and
+display the details.
+package MathPackage;
+import java.io.*;
+import java.util.Scanner;
+public class Slip29
+{
+int cno;
+String cname;
+String cphno;
+String add;
+
+Slip29(int cno,String cname,String cphno,String add)
+{
+this.cno=cno;
+this.cname=cname;
+this.cphno=cphno;
+this.add=add;
+}
+void search(String phn)
+
+{
+System.out.println(&quot;customer phno:&quot;+cphno);
+System.out.println(&quot;customer phno:&quot;+phn);
+if(phn.equals(cphno)==true)
+{
+System.out.println(&quot;Customer No:&quot;+cno);
+System.out.println(&quot;Customer No:&quot;+cname);
+System.out.println(&quot;Customer No:&quot;+cphno);
+System.out.println(&quot;Customer No:&quot;+add);
+}
+else
+{
+System.out.println(&quot;No Such Customer&quot;);
+}
+
+}
+
+public static void main(String[] args)
+{
+Scanner sc=new Scanner(System.in);
+
+System.out.println(&quot;Enter customer no:&quot;);
+int cno=sc.nextInt();
+System.out.println(&quot;Enter customer Name:&quot;);
+String cname=sc.next();
+System.out.println(&quot;Enter customer contact number:&quot;);
+String con_no=sc.next();
+System.out.println(&quot;Enter customer Address:&quot;);
+String address=sc.next();
+
+Slip29 c=new Slip29(cno,cname,con_no,address);
+System.out.println(&quot;Enter Phone Number:&quot;);
+String phn=sc.next();
+c.search(phn);
+
+}
+}
